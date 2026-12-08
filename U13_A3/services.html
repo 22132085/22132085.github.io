@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Mobile World Station</title>
+        <style>
+            p {
+                font-family: Verdana;
+            }
+
+            h1 {
+                font-family: 'Noto Sans';
+            }
+
+            h2 {
+                font-family: Helvetica;
+            }
+
+            body {
+                max-width: 900px;
+                margin: 0 auto;
+            }
+
+            a:link {
+                color: #31E5E8;
+            }
+
+            a:active {
+                color: #2BBFC2
+            }
+
+            a:visited {
+                color: #2BBFC2
+            }
+
+            a:hover {
+                color: #60F2F7
+            }
+
+            .column1 {
+                float: left;
+                width: 50%;
+            }
+
+            .column2 {
+                float: left;
+                width: 50%;
+            }
+
+            .row:after {
+                content: "";
+                display: table;
+                clear: both;
+            }
+
+            .service1 {
+                opacity: 1;
+                display: block;
+                width: 100%;
+                height: auto;
+                transition: .5s ease;
+                backface-visibility: hidden;
+            }
+
+            .middle1 {
+                transition: .5s ease;
+                opacity: 0;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                -ms-transform: translate(-50%, -50%)
+            }
+
+            .container1 {
+                position: relative;
+                width: 50%;
+            }
+
+            .container1:hover .service1 {
+                opacity: 0.3;
+            }
+
+            .container1:hover .middle1 {
+                opacity: 1;
+            }
+
+            .text {
+                background-color: #b786fc;
+                color: white;
+                font-size: 13px;
+                padding: 16px;
+                font-family: Verdana;
+            }
+            
+            .service2 {
+                opacity: 1;
+                display: block;
+                width: 100%;
+                height: auto;
+                transition: .5s ease;
+                backface-visibility: hidden;
+            }
+
+            .middle2 {
+                transition: .5s ease;
+                opacity: 0;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                -ms-transform: translate(-50%, -50%)
+            }
+
+            .container2 {
+                position: relative;
+                width: 50%;
+            }
+
+            .container2:hover .service2 {
+                opacity: 0.3;
+            }
+
+            .container2:hover .middle2 {
+                opacity: 1;
+            }
+
+            .service3 {
+                opacity: 1;
+                display: block;
+                height: auto;
+                transition: .5s ease;
+                backface-visibility: hidden;
+            }
+
+            .middle3 {
+                transition: .5s ease;
+                opacity: 0;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                -ms-transform: translate(-50%, -50%)
+            }
+
+            .container3 {
+                position: relative;
+                width: 50%;
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .container3:hover .service3 {
+                opacity: 0.3;
+            }
+
+            .container3:hover .middle3 {
+                opacity: 1;
+            }
+        </style>
+    </head>
+    <body>
+        <img src="images/banner3.png" class="banner" alt="Mobile World Station banner">
+        <nav>
+            <p>
+                <a href="index.html">Home</a> : <a href="contact.html">Contact</a> : <a href="latest.html">Latest</a> : <a href="accessories.html">Accessories</a> : <a href="services.html">Mobile Services</a> : <a href="apple.html">Apple</a> : <a href="samsung.html">Samsung</a> : <a href="android.html">Android</a>  
+            </p>
+        </nav>
+        <h1>Mobile Services</h1>
+        <div class="row">
+            <div class="column1">
+                <div class="container1">
+                    <img src="images/service1.png" alt="Three Mobile Service" class="service1">
+                    <div class="middle1">
+                        <div class="text">Three UK is a major British provider owned by Vodafone</div>
+                    </div>
+                </div>
+            </div>
+            <div class="column2">
+                <div class="container2">
+                    <img src="images/service2.png" alt="O2 Mobile Service" class="service2">
+                    <div class="middle2">
+                        <div class="text">Major provider providing pay motnhly and pay as you go mobile plans as well as being part of Virgin Media O2</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container3">
+            <img src="images/service3.png" alt="BT Mobile Service" class="service3">
+            <div class="middle3">
+                <div class="text">Major provider providing 30-day rolling SIM plans exclusively for BT broadband customers</div>
+            </div>
+        </div>
+    </body>
+</html>
